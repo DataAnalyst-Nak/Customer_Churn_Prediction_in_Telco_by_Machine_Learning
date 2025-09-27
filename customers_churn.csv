@@ -1,0 +1,1201 @@
+Age,Salary,TenureMonths,City,Plan,MonthlyUsageHours,SupportTickets,Churn
+22,92455.0,58,Houston,Standard,74.8,2,0
+58,59445.0,32,New York,Premium,75.1,2,0
+52,72996.0,39,Phoenix,Standard,63.4,5,0
+40,18000.0,37,Houston,Standard,53.2,2,0
+40,39560.0,60,New York,Premium,86.0,0,0
+62,58537.0,45,Chicago,Standard,,1,0
+22,41413.0,8,Chicago,Standard,31.2,5,0
+54,80717.0,5,Houston,Basic,40.8,4,0
+28,108941.0,25,Houston,Basic,57.6,3,0
+22,39114.0,31,Houston,Premium,70.9,3,0
+45,46576.0,41,Chicago,Standard,68.5,3,0
+68,70180.0,29,Los Angeles,Basic,56.9,3,0
+56,100445.0,31,Chicago,Standard,56.6,3,0
+57,38108.0,56,Phoenix,Basic,70.1,1,0
+55,70479.0,21,Chicago,Premium,57.4,5,0
+58,105069.0,30,Chicago,Basic,50.5,2,0
+44,28661.0,34,Los Angeles,Premium,64.4,4,0
+24,36816.0,29,Houston,Standard,56.7,4,0
+61,55681.0,59,Phoenix,Basic,77.8,1,0
+41,53547.0,58,New York,Basic,95.5,2,0
+44,82877.0,31,New York,Premium,58.6,5,0
+37,70317.0,28,Chicago,Basic,53.9,5,0
+27,25951.0,36,Los Angeles,Basic,54.7,1,0
+66,76339.0,11,Chicago,Standard,38.6,8,0
+58,52294.0,26,New York,Basic,53.7,2,0
+51,93038.0,14,Los Angeles,Basic,50.4,5,0
+38,51193.0,9,Chicago,Basic,38.5,6,0
+60,50994.0,6,Chicago,Premium,48.9,5,0
+46,76905.0,36,Chicago,Basic,55.8,7,0
+41,81784.0,1,Houston,Basic,28.3,5,0
+41,74858.0,39,Chicago,Basic,59.7,3,0
+29,27917.0,26,Houston,Basic,54.2,1,0
+22,76837.0,22,Chicago,Basic,52.7,3,0
+46,42245.0,47,Chicago,Basic,73.1,2,0
+64,70176.0,33,Chicago,Basic,59.0,2,1
+21,33678.0,45,New York,Basic,66.1,3,1
+62,74819.0,43,New York,Premium,66.7,2,0
+61,47255.0,2,Chicago,Basic,40.6,5,0
+32,,13,Houston,Basic,41.3,4,0
+50,80704.0,35,Chicago,Premium,77.8,0,0
+26,70316.0,59,New York,Premium,95.6,2,0
+57,51493.0,10,Chicago,Standard,42.3,4,0
+54,96926.0,7,New York,Basic,34.5,5,0
+36,55306.0,57,Houston,Basic,76.3,2,0
+21,65706.0,59,Houston,Basic,79.8,2,0
+68,70916.0,11,Chicago,Basic,42.2,4,0
+41,51367.0,25,Chicago,Basic,46.9,8,0
+64,75365.0,38,Los Angeles,Standard,66.3,3,0
+53,53264.0,12,Los Angeles,Basic,50.2,1,0
+58,55944.0,20,Houston,Standard,48.9,3,0
+57,94978.0,24,Houston,Basic,42.9,4,0
+28,42107.0,39,Los Angeles,Basic,67.9,1,0
+36,18000.0,19,Los Angeles,Standard,44.9,4,0
+42,100441.0,25,New York,Premium,64.8,4,0
+43,121085.0,18,New York,Basic,50.5,3,0
+20,56084.0,46,New York,Standard,,3,0
+46,22390.0,10,Los Angeles,Basic,45.6,2,0
+26,58169.0,14,Phoenix,Basic,48.4,5,0
+56,58703.0,15,Los Angeles,Standard,50.6,4,0
+53,60822.0,55,New York,Basic,75.8,2,0
+65,40505.0,57,New York,Basic,66.1,0,0
+56,77750.0,31,Los Angeles,Standard,65.9,3,0
+37,76539.0,10,Houston,Basic,46.7,3,1
+68,32123.0,46,Los Angeles,Basic,61.0,3,0
+39,80382.0,30,Houston,Basic,51.3,5,1
+34,110159.0,51,Houston,Premium,81.4,5,0
+65,68783.0,22,New York,Standard,57.9,1,0
+37,57579.0,60,Chicago,Basic,75.5,2,0
+21,61876.0,49,Phoenix,Basic,76.0,2,0
+42,78536.0,14,Los Angeles,Standard,35.4,4,0
+59,26925.0,44,New York,Basic,60.7,3,0
+27,68617.0,18,Phoenix,Standard,35.6,5,0
+42,56410.0,21,Phoenix,Standard,47.8,1,0
+24,105652.0,16,Chicago,Basic,56.5,4,0
+53,61168.0,41,Chicago,Basic,77.3,3,0
+42,101694.0,16,New York,Basic,51.3,1,0
+35,40718.0,39,Houston,Basic,59.8,3,0
+29,77920.0,35,Los Angeles,Basic,58.0,5,0
+47,72027.0,46,New York,Premium,81.1,3,0
+52,45881.0,60,Chicago,Basic,69.8,1,0
+66,68903.0,1,Phoenix,Standard,36.4,1,0
+40,91675.0,60,Houston,Standard,87.8,1,0
+26,57877.0,7,New York,Basic,34.4,5,1
+61,27777.0,32,New York,Basic,53.6,4,0
+50,64614.0,21,Phoenix,Basic,50.9,4,0
+54,45147.0,39,Phoenix,Standard,66.9,1,0
+23,57468.0,44,Chicago,Basic,64.8,1,0
+34,63205.0,52,Chicago,Standard,72.7,3,0
+57,27476.0,25,Los Angeles,Premium,70.3,0,0
+61,29456.0,56,Los Angeles,Standard,88.3,1,0
+40,75605.0,20,New York,Premium,61.0,2,0
+59,53500.0,13,New York,Standard,42.0,8,0
+61,18000.0,23,New York,Premium,71.3,4,0
+38,82267.0,32,Houston,Premium,66.4,2,0
+64,70992.0,41,New York,Standard,59.4,0,0
+32,49295.0,50,New York,Premium,84.8,0,0
+30,36030.0,14,Chicago,Premium,64.2,2,0
+53,83388.0,19,New York,Standard,50.8,5,0
+51,72686.0,57,New York,Standard,76.6,1,0
+25,117417.0,27,Chicago,Standard,47.7,2,0
+61,,15,Los Angeles,Premium,58.0,2,0
+28,73529.0,60,Chicago,Basic,86.6,1,0
+59,61328.0,27,Phoenix,Premium,59.8,1,0
+18,82969.0,60,New York,Standard,78.5,0,0
+59,78752.0,56,Phoenix,Premium,84.2,1,0
+58,92538.0,55,Phoenix,Basic,70.9,2,0
+58,53531.0,35,Houston,Standard,62.4,3,0
+52,55421.0,48,Chicago,Standard,73.1,2,0
+42,54460.0,58,Chicago,Premium,90.5,1,0
+54,82398.0,17,Chicago,Premium,52.3,4,0
+32,97964.0,3,Chicago,Standard,29.7,3,0
+58,54906.0,20,New York,Standard,50.1,6,0
+46,55655.0,39,Phoenix,Basic,60.6,3,0
+41,71910.0,33,Chicago,Premium,81.4,2,0
+44,59593.0,5,Houston,Basic,45.0,12,0
+47,85945.0,34,Los Angeles,Standard,70.6,5,0
+19,18000.0,11,New York,Standard,38.5,4,0
+25,46812.0,31,Los Angeles,Basic,60.1,5,0
+30,47787.0,35,Los Angeles,Basic,66.2,3,0
+23,18000.0,39,Los Angeles,Basic,67.4,4,0
+40,43800.0,25,Los Angeles,Premium,61.3,4,0
+52,44867.0,25,New York,Standard,61.9,3,0
+52,60576.0,41,Chicago,Basic,65.7,2,0
+42,89485.0,45,Los Angeles,Standard,68.4,3,0
+62,59609.0,49,Phoenix,Basic,61.8,2,0
+47,42322.0,21,New York,Premium,66.3,2,0
+22,63747.0,26,Los Angeles,Basic,51.8,5,0
+57,88082.0,20,Los Angeles,Basic,52.1,5,0
+47,43529.0,32,Chicago,Basic,61.1,2,0
+51,44967.0,8,Los Angeles,Standard,43.2,4,0
+47,77288.0,26,Chicago,Standard,51.5,7,0
+46,60126.0,12,Phoenix,Standard,47.9,6,0
+22,79245.0,32,Los Angeles,Standard,56.1,5,1
+47,64700.0,52,Chicago,Basic,64.3,2,0
+59,80437.0,60,New York,Basic,82.6,1,0
+33,,27,New York,Basic,49.1,5,0
+49,64734.0,4,Los Angeles,Premium,40.7,5,0
+19,60365.0,14,New York,Basic,40.8,3,0
+36,38250.0,7,Chicago,Premium,50.8,7,0
+40,30603.0,46,Chicago,Basic,68.5,2,0
+69,80086.0,60,Houston,Basic,66.4,1,0
+29,57279.0,34,Los Angeles,Basic,,2,0
+32,42510.0,11,Chicago,Basic,51.9,3,0
+39,62884.0,2,Los Angeles,Standard,33.8,6,0
+69,89816.0,59,New York,Standard,78.3,0,0
+62,18000.0,19,New York,Basic,55.7,4,0
+19,32074.0,7,Chicago,Standard,48.6,1,0
+30,44696.0,11,Phoenix,Standard,45.5,10,1
+60,97146.0,16,New York,Premium,40.8,4,0
+21,71217.0,40,Chicago,Premium,84.7,3,0
+62,81881.0,54,Houston,Standard,77.4,3,0
+32,39916.0,17,Houston,Premium,74.5,2,0
+65,40370.0,42,Chicago,Standard,61.7,2,0
+33,74852.0,4,Chicago,Standard,28.1,5,0
+40,66282.0,1,Chicago,Standard,37.5,4,0
+52,77072.0,4,Houston,Basic,37.8,4,0
+24,60871.0,56,New York,Standard,80.5,1,0
+46,71119.0,35,Phoenix,Premium,77.4,3,0
+44,68479.0,49,New York,Basic,71.3,1,0
+58,82111.0,2,Houston,Premium,47.5,3,0
+69,82754.0,2,New York,Premium,49.7,6,0
+52,29363.0,51,New York,Basic,70.1,3,0
+39,18000.0,7,New York,Standard,38.6,5,1
+39,87038.0,10,Los Angeles,Premium,60.5,3,0
+39,91130.0,32,Los Angeles,Premium,76.5,3,0
+60,42546.0,37,New York,Basic,68.8,3,0
+34,24084.0,14,Los Angeles,Basic,45.9,3,0
+26,67179.0,27,Los Angeles,Standard,42.8,3,0
+35,85478.0,41,Houston,Basic,64.8,2,0
+19,104547.0,27,Phoenix,Basic,50.3,4,0
+23,76359.0,23,Chicago,Basic,50.6,5,0
+22,56822.0,5,New York,Basic,34.5,6,0
+58,45351.0,28,Los Angeles,Standard,54.5,5,0
+55,65252.0,49,Phoenix,Standard,,4,0
+54,58416.0,38,New York,Standard,56.8,1,0
+42,42669.0,54,Los Angeles,Standard,83.3,0,0
+55,110073.0,8,Phoenix,Basic,35.5,5,0
+26,104274.0,1,Phoenix,Basic,36.7,5,0
+64,89993.0,33,Los Angeles,Basic,66.1,2,0
+44,44741.0,11,Chicago,Basic,51.2,2,0
+66,83810.0,36,Los Angeles,Basic,66.4,3,0
+25,79072.0,55,Houston,Basic,74.5,5,0
+43,74736.0,21,New York,Basic,53.5,6,0
+54,92493.0,33,New York,Basic,67.0,4,0
+43,78978.0,41,Chicago,Standard,65.9,5,0
+41,81280.0,10,New York,Standard,31.6,5,0
+26,79012.0,54,Chicago,Premium,82.8,0,0
+37,72497.0,13,Los Angeles,Standard,50.4,3,0
+30,25761.0,49,Phoenix,Standard,66.5,3,0
+33,66840.0,40,Houston,Basic,74.0,3,0
+53,52764.0,9,Los Angeles,Standard,43.2,3,0
+50,36843.0,44,Houston,Basic,69.0,1,0
+49,102000.0,12,New York,Basic,51.5,4,0
+36,103038.0,36,Los Angeles,Basic,61.3,2,0
+67,,58,New York,Basic,79.7,0,0
+22,70615.0,58,Houston,Basic,84.1,0,0
+35,94714.0,53,Houston,Standard,64.9,2,0
+24,65265.0,30,Phoenix,Premium,67.5,1,0
+35,69462.0,34,Houston,Standard,63.6,5,0
+68,40944.0,19,Phoenix,Standard,50.7,3,0
+37,73734.0,56,New York,Standard,83.7,3,0
+65,66328.0,29,Phoenix,Basic,46.7,4,0
+43,36342.0,47,Chicago,Standard,59.6,2,0
+54,63874.0,22,Los Angeles,Standard,57.7,2,0
+41,63246.0,45,Chicago,Basic,72.0,4,0
+31,104546.0,14,Los Angeles,Basic,43.4,6,0
+57,84673.0,45,Los Angeles,Premium,79.2,4,0
+68,65252.0,3,New York,Standard,44.1,3,0
+31,70473.0,7,New York,Standard,36.6,4,0
+58,65973.0,22,Los Angeles,Standard,47.2,4,0
+31,60536.0,29,Phoenix,Basic,58.1,3,0
+55,41187.0,43,Chicago,Standard,73.3,1,0
+59,61677.0,22,Chicago,Basic,45.3,3,0
+41,48586.0,2,Los Angeles,Basic,33.7,8,0
+56,37493.0,20,Los Angeles,Standard,49.5,3,0
+32,76247.0,27,New York,Basic,58.9,2,0
+22,73608.0,33,Houston,Standard,59.5,3,0
+23,25692.0,39,New York,Basic,60.3,3,0
+41,62301.0,15,Houston,Standard,52.7,6,0
+64,86905.0,37,Houston,Standard,55.8,7,1
+24,88303.0,38,Chicago,Standard,62.8,1,0
+41,87568.0,47,Houston,Standard,59.4,3,0
+54,65856.0,32,Los Angeles,Premium,64.7,3,0
+28,46409.0,49,Phoenix,Standard,75.0,1,0
+55,41159.0,14,Houston,Standard,49.7,2,0
+33,72581.0,43,Houston,Standard,72.3,0,0
+60,73344.0,3,Chicago,Basic,38.1,9,0
+48,93321.0,7,Houston,Basic,54.0,4,0
+46,89200.0,52,Phoenix,Basic,67.8,3,0
+27,62091.0,29,Los Angeles,Basic,42.4,9,0
+42,37627.0,38,Houston,Basic,56.6,3,1
+62,57980.0,37,Houston,Basic,55.6,6,0
+19,69779.0,42,Los Angeles,Standard,58.2,5,0
+57,60554.0,15,Phoenix,Basic,47.4,4,0
+43,52286.0,11,Los Angeles,Premium,60.0,6,0
+55,70563.0,3,Chicago,Basic,46.4,6,0
+52,53913.0,52,New York,Standard,76.1,2,0
+40,51183.0,14,New York,Basic,57.4,6,0
+34,71852.0,35,Houston,Standard,58.8,3,0
+50,56156.0,28,Los Angeles,Basic,46.5,3,0
+25,70370.0,10,Los Angeles,Standard,49.8,4,0
+48,71010.0,25,New York,Basic,43.2,3,0
+22,39933.0,5,Los Angeles,Premium,46.4,3,0
+51,54413.0,11,Houston,Basic,47.3,4,0
+50,96631.0,9,Phoenix,Standard,40.6,6,1
+22,39434.0,50,New York,Basic,,1,0
+57,18434.0,35,Chicago,Standard,55.4,1,0
+39,24039.0,56,Los Angeles,Standard,77.3,0,0
+58,65640.0,27,Chicago,Basic,61.6,3,0
+20,,13,Los Angeles,Basic,45.6,4,1
+27,62413.0,37,Los Angeles,Basic,58.1,2,0
+43,91712.0,56,Los Angeles,Basic,69.0,1,0
+27,18000.0,32,Chicago,Premium,64.1,3,0
+35,,2,Los Angeles,Basic,40.5,4,0
+52,,19,Los Angeles,Basic,51.5,4,0
+25,40189.0,56,Houston,Premium,82.5,0,0
+53,56644.0,32,Houston,Basic,44.1,5,0
+23,48436.0,58,Los Angeles,Basic,81.2,0,0
+27,45324.0,31,Houston,Standard,52.9,3,0
+48,57822.0,1,Houston,Premium,49.2,7,0
+59,96405.0,53,New York,Standard,69.2,2,0
+26,105423.0,46,Chicago,Standard,62.3,3,0
+33,57609.0,43,Los Angeles,Premium,79.6,0,0
+66,106911.0,59,Houston,Basic,92.7,1,0
+69,,12,New York,Premium,59.3,4,0
+48,103581.0,55,Chicago,Premium,85.1,3,0
+41,62947.0,14,New York,Premium,59.1,3,0
+36,67883.0,59,Los Angeles,Basic,68.0,1,0
+49,73040.0,12,Phoenix,Basic,36.5,6,0
+48,134935.0,34,Los Angeles,Standard,45.2,3,0
+33,83728.0,48,Houston,Standard,80.8,2,0
+19,49440.0,5,Phoenix,Standard,49.3,4,0
+25,86318.0,5,Houston,Premium,51.7,5,0
+67,57040.0,51,New York,Standard,72.4,3,0
+39,54225.0,4,Houston,Basic,28.6,6,0
+43,84989.0,37,New York,Basic,61.0,3,0
+42,65684.0,57,Los Angeles,Basic,87.2,2,0
+58,71129.0,37,Houston,Basic,62.3,4,0
+21,65308.0,29,Chicago,Basic,51.1,6,0
+22,72405.0,26,Chicago,Premium,55.2,2,0
+32,74349.0,39,Los Angeles,Standard,68.7,7,0
+43,22387.0,35,Houston,Standard,61.3,2,0
+52,79665.0,31,Houston,Basic,45.3,6,0
+43,43396.0,10,Los Angeles,Standard,36.3,6,0
+40,33269.0,40,Phoenix,Premium,67.4,2,0
+66,63715.0,45,New York,Premium,,0,0
+26,66848.0,43,New York,Standard,66.7,4,0
+47,49743.0,5,Chicago,Premium,48.7,2,0
+46,,43,Phoenix,Standard,70.1,4,0
+42,35472.0,44,New York,Standard,69.0,1,0
+59,56047.0,12,New York,Premium,60.4,5,0
+31,52133.0,51,New York,Basic,71.9,0,0
+67,63975.0,32,Houston,Basic,76.4,4,0
+35,71135.0,29,New York,Basic,54.3,2,0
+46,42826.0,44,Los Angeles,Standard,,3,0
+45,80934.0,31,Phoenix,Standard,53.7,1,0
+62,66386.0,33,New York,Standard,59.1,2,0
+40,23377.0,19,Chicago,Basic,39.1,4,0
+32,21911.0,56,Los Angeles,Basic,79.1,0,0
+19,64729.0,59,Houston,Premium,77.1,1,0
+36,60139.0,8,Los Angeles,Basic,44.7,2,0
+60,62725.0,44,Los Angeles,Premium,70.4,1,0
+18,64384.0,2,New York,Basic,35.8,4,0
+64,69962.0,23,Houston,Standard,55.8,4,0
+46,85848.0,59,Houston,Standard,93.2,0,1
+25,40556.0,11,New York,Premium,47.7,4,0
+33,39217.0,23,Los Angeles,Basic,49.6,6,1
+46,40947.0,14,Phoenix,Premium,52.6,3,0
+34,71356.0,44,New York,Standard,,4,0
+23,,28,Los Angeles,Standard,53.6,1,0
+52,55511.0,36,Chicago,Standard,68.1,1,0
+52,18000.0,57,Los Angeles,Basic,73.5,2,0
+24,27512.0,32,New York,Standard,73.2,2,0
+32,46673.0,45,Los Angeles,Basic,71.7,1,0
+30,52730.0,6,New York,Basic,33.9,5,0
+52,56015.0,13,Chicago,Standard,43.3,4,0
+55,65849.0,57,Houston,Standard,73.2,0,0
+55,58142.0,52,Chicago,Basic,79.5,0,0
+66,88085.0,40,New York,Basic,53.6,4,1
+57,50128.0,23,Houston,Basic,42.5,6,0
+34,46029.0,12,New York,Basic,42.9,2,0
+23,75535.0,52,Houston,Standard,78.8,0,0
+49,31216.0,48,Los Angeles,Basic,76.2,4,0
+65,,15,Houston,Premium,61.9,8,0
+68,67256.0,36,New York,Basic,64.0,4,0
+29,61756.0,38,New York,Basic,63.2,2,0
+30,99942.0,29,Los Angeles,Premium,70.1,5,0
+19,51311.0,56,New York,Basic,69.7,1,0
+25,110327.0,8,New York,Basic,31.1,4,0
+46,60041.0,16,Houston,Premium,61.7,2,0
+46,36906.0,6,Houston,Premium,43.2,6,0
+37,66538.0,42,New York,Standard,66.0,2,0
+34,41323.0,39,Phoenix,Basic,65.9,1,0
+61,48461.0,60,Houston,Standard,80.7,1,0
+41,73735.0,33,Houston,Premium,75.2,3,0
+60,77223.0,10,Chicago,Premium,58.5,4,0
+68,51312.0,28,Chicago,Basic,57.4,3,1
+34,86723.0,6,Chicago,Basic,38.1,4,0
+28,90465.0,41,Chicago,Basic,64.8,4,0
+67,96599.0,41,Phoenix,Basic,63.0,1,0
+51,76647.0,52,New York,Standard,71.1,3,0
+33,94995.0,21,Los Angeles,Basic,68.1,2,0
+50,23622.0,19,New York,Basic,52.2,2,0
+44,58006.0,5,Phoenix,Basic,40.4,7,0
+65,45926.0,25,Los Angeles,Standard,48.4,5,0
+31,67623.0,29,Chicago,Basic,63.9,2,0
+69,52428.0,46,Houston,Basic,72.8,3,0
+66,61345.0,46,Phoenix,Basic,74.5,1,0
+27,106408.0,9,New York,Premium,55.7,2,0
+26,61266.0,18,Houston,Basic,57.4,1,0
+45,74103.0,31,Phoenix,Standard,68.3,0,0
+20,59890.0,21,New York,Basic,52.5,4,0
+33,66666.0,2,Houston,Basic,36.6,5,0
+40,65132.0,51,Los Angeles,Basic,77.0,3,0
+68,74863.0,44,Chicago,Basic,60.7,4,0
+69,90637.0,32,Los Angeles,Basic,53.0,5,0
+25,101243.0,20,New York,Standard,49.8,4,0
+64,71812.0,51,New York,Standard,61.2,3,0
+22,77970.0,3,New York,Basic,42.2,6,0
+56,39681.0,27,New York,Basic,49.0,4,0
+61,63067.0,49,Chicago,Standard,69.0,1,0
+64,85686.0,58,Los Angeles,Basic,76.6,1,0
+29,84051.0,16,New York,Basic,46.1,6,0
+64,69655.0,40,Chicago,Basic,62.2,3,0
+24,84501.0,12,Chicago,Basic,42.0,7,0
+44,75797.0,7,Chicago,Standard,36.3,10,0
+42,91407.0,22,Phoenix,Premium,58.0,5,0
+34,71366.0,54,Los Angeles,Premium,80.6,1,0
+19,57175.0,42,Houston,Premium,82.1,3,0
+58,72389.0,30,New York,Basic,45.0,3,0
+35,18000.0,17,Houston,Basic,46.9,4,0
+52,73423.0,9,Phoenix,Basic,37.6,7,1
+39,18000.0,17,Houston,Basic,50.6,4,1
+37,27084.0,10,Chicago,Basic,35.5,3,0
+64,74939.0,12,Chicago,Basic,40.2,6,0
+22,75506.0,42,Los Angeles,Standard,66.6,1,0
+56,39427.0,8,Chicago,Basic,47.0,6,0
+56,49334.0,3,Houston,Basic,42.4,2,0
+37,95152.0,33,Phoenix,Standard,52.5,3,0
+31,54351.0,18,Los Angeles,Basic,45.1,5,0
+18,114344.0,28,New York,Premium,72.4,2,0
+66,64958.0,9,Chicago,Basic,36.4,3,0
+67,73977.0,13,New York,Standard,45.0,4,0
+30,100571.0,27,New York,Basic,53.9,5,0
+19,67883.0,42,Los Angeles,Standard,62.5,4,0
+24,42948.0,25,Houston,Basic,68.8,5,0
+21,62586.0,33,New York,Basic,,4,0
+61,64217.0,32,New York,Standard,60.0,5,0
+64,34976.0,17,New York,Basic,41.1,7,0
+25,59372.0,17,Houston,Basic,51.3,4,0
+56,48672.0,26,Chicago,Premium,69.4,4,0
+27,85336.0,2,New York,Basic,32.2,7,0
+37,65761.0,42,New York,Standard,64.5,4,1
+49,58778.0,37,Chicago,Standard,58.5,1,0
+55,62664.0,19,Los Angeles,Basic,41.8,5,0
+63,69909.0,23,Chicago,Standard,59.2,3,0
+20,78570.0,20,Los Angeles,Basic,47.6,3,0
+28,43006.0,40,Phoenix,Standard,50.6,2,0
+32,42085.0,46,Los Angeles,Basic,79.7,2,0
+34,89303.0,7,Chicago,Basic,35.1,6,0
+69,55929.0,25,New York,Basic,52.8,3,0
+58,33829.0,1,Phoenix,Premium,58.9,2,0
+34,74764.0,28,Phoenix,Standard,55.4,3,0
+68,75194.0,15,Houston,Premium,57.4,2,0
+43,31324.0,21,Los Angeles,Standard,41.0,7,0
+44,70049.0,28,New York,Standard,48.1,1,0
+40,81183.0,20,Houston,Standard,47.5,6,0
+25,73237.0,24,Houston,Premium,65.8,3,0
+66,78904.0,46,New York,Standard,70.9,2,0
+18,34106.0,49,Los Angeles,Basic,69.0,1,0
+27,72283.0,1,Los Angeles,Standard,,11,1
+29,58342.0,23,Houston,Standard,37.9,8,0
+32,54379.0,51,Chicago,Basic,76.0,1,0
+24,84152.0,32,Chicago,Basic,62.3,0,0
+18,97544.0,13,Chicago,Basic,54.1,8,0
+53,104476.0,36,New York,Premium,72.4,2,0
+68,93926.0,9,Los Angeles,Basic,39.5,1,1
+24,62586.0,2,New York,Premium,49.4,2,0
+33,72760.0,38,Houston,Basic,61.0,3,0
+44,81870.0,31,Los Angeles,Standard,62.5,1,0
+66,67666.0,46,Los Angeles,Basic,69.2,2,0
+54,67877.0,21,New York,Premium,54.8,2,0
+57,83123.0,52,New York,Standard,63.3,2,0
+48,63696.0,26,Chicago,Basic,56.5,3,0
+39,48956.0,45,New York,Basic,77.5,1,0
+28,55882.0,7,New York,Basic,40.3,6,0
+62,78946.0,6,Houston,Basic,44.1,6,0
+59,65066.0,47,Los Angeles,Standard,76.6,1,0
+19,,51,Los Angeles,Premium,84.0,2,0
+55,79742.0,57,Los Angeles,Standard,72.3,1,0
+22,56753.0,20,Houston,Standard,53.7,1,0
+56,81637.0,2,Los Angeles,Basic,39.8,11,1
+60,73335.0,59,Houston,Premium,90.9,2,0
+24,37834.0,37,Phoenix,Premium,75.2,5,0
+40,96731.0,15,Chicago,Basic,42.4,6,0
+24,53984.0,46,Los Angeles,Premium,77.9,2,0
+47,28588.0,55,Houston,Basic,73.6,3,0
+66,42009.0,18,Los Angeles,Premium,56.9,6,0
+22,42537.0,47,Los Angeles,Premium,87.5,1,0
+38,66148.0,48,Chicago,Standard,55.5,3,0
+68,,31,Los Angeles,Basic,59.2,2,0
+33,57590.0,38,New York,Standard,61.7,4,0
+24,78633.0,17,Los Angeles,Basic,39.9,4,0
+43,72477.0,56,New York,Standard,81.4,0,0
+44,71953.0,59,Los Angeles,Basic,75.0,0,0
+52,74016.0,59,Chicago,Standard,75.6,2,0
+34,78555.0,45,Phoenix,Premium,87.1,5,0
+67,18625.0,3,New York,Basic,44.9,4,0
+45,56982.0,22,Chicago,Basic,57.3,1,0
+32,,27,Los Angeles,Standard,54.7,7,0
+67,65793.0,58,New York,Basic,76.9,1,0
+66,64898.0,33,New York,Basic,70.8,4,0
+43,88002.0,33,New York,Basic,66.0,1,1
+19,91128.0,9,New York,Basic,39.9,2,0
+49,69461.0,48,New York,Standard,61.2,3,0
+46,53992.0,21,Los Angeles,Standard,54.2,4,0
+25,75674.0,6,Chicago,Basic,40.5,4,0
+50,53386.0,60,New York,Standard,69.0,3,0
+61,64969.0,12,New York,Basic,45.0,7,0
+23,86695.0,1,New York,Basic,33.5,7,0
+55,52729.0,5,Chicago,Standard,43.3,4,0
+25,82725.0,28,Los Angeles,Basic,57.3,5,0
+56,79903.0,7,Chicago,Standard,35.4,7,0
+39,43995.0,51,New York,Premium,86.2,2,0
+18,86426.0,31,New York,Standard,52.1,7,0
+68,80368.0,20,Phoenix,Standard,49.1,2,0
+26,67242.0,1,New York,Basic,34.3,4,0
+48,48229.0,29,New York,Basic,62.9,4,0
+27,46097.0,10,New York,Basic,43.4,2,0
+66,53171.0,59,Phoenix,Standard,85.2,3,0
+56,76937.0,18,Chicago,Premium,69.5,4,0
+59,43976.0,29,Chicago,Basic,52.5,3,0
+40,74625.0,2,Phoenix,Basic,19.0,6,0
+42,37681.0,8,New York,Basic,46.0,7,0
+50,60510.0,13,Phoenix,Standard,44.2,3,0
+58,67412.0,4,New York,Standard,35.1,3,1
+62,118793.0,44,Chicago,Standard,64.2,2,0
+18,34699.0,57,Los Angeles,Premium,84.7,1,0
+52,97384.0,60,Los Angeles,Basic,,2,0
+23,68297.0,16,Phoenix,Standard,48.4,4,0
+32,74046.0,48,New York,Standard,79.7,0,0
+61,67604.0,31,Phoenix,Basic,62.0,2,0
+31,74784.0,3,Los Angeles,Premium,45.3,6,0
+59,61619.0,6,Chicago,Basic,37.7,5,0
+42,96989.0,33,Phoenix,Standard,64.6,1,0
+30,54958.0,26,New York,Standard,60.7,2,0
+35,89909.0,1,Phoenix,Premium,47.8,11,0
+45,50824.0,56,Chicago,Standard,72.6,4,0
+57,63674.0,44,Houston,Basic,68.0,3,0
+49,41417.0,31,New York,Premium,70.2,5,0
+66,75011.0,60,Chicago,Standard,77.7,0,0
+63,96793.0,59,Chicago,Standard,71.7,1,0
+57,63298.0,59,Los Angeles,Standard,72.9,2,0
+49,60669.0,16,New York,Basic,43.6,7,0
+33,40478.0,53,New York,Standard,77.7,2,0
+39,59956.0,31,Houston,Premium,73.4,6,0
+24,29959.0,44,New York,Basic,58.8,3,0
+37,44917.0,52,Houston,Standard,68.7,3,0
+66,69989.0,10,Phoenix,Premium,50.5,5,0
+40,94018.0,27,New York,Standard,61.2,2,0
+23,126803.0,8,New York,Premium,47.4,6,0
+51,52095.0,17,Chicago,Basic,47.2,2,0
+68,96577.0,25,New York,Premium,53.4,6,0
+63,70363.0,52,Chicago,Basic,76.0,2,0
+32,61673.0,52,Chicago,Standard,72.9,1,0
+41,74517.0,24,Chicago,Standard,52.1,0,0
+45,66362.0,20,Los Angeles,Standard,51.0,1,0
+30,67429.0,32,Chicago,Premium,73.3,6,0
+31,56017.0,55,Chicago,Standard,66.6,5,0
+30,34242.0,59,New York,Standard,71.9,3,0
+69,31040.0,14,Chicago,Basic,56.8,0,0
+56,79371.0,12,Phoenix,Standard,46.1,3,0
+61,58913.0,43,Chicago,Standard,70.3,3,0
+60,51886.0,19,Los Angeles,Basic,54.3,1,0
+67,65187.0,12,Los Angeles,Standard,43.8,5,0
+23,82489.0,2,New York,Premium,45.2,5,0
+63,68968.0,25,New York,Standard,60.1,2,0
+21,50567.0,24,New York,Standard,61.4,2,0
+42,91978.0,34,Phoenix,Basic,65.2,5,0
+48,99742.0,13,New York,Standard,36.8,6,0
+36,75880.0,43,Houston,Basic,74.9,2,0
+25,86421.0,41,New York,Basic,64.4,1,0
+27,92323.0,28,Los Angeles,Standard,51.7,3,0
+60,89862.0,11,Los Angeles,Basic,44.7,2,0
+34,78510.0,31,Los Angeles,Basic,64.9,1,0
+34,78164.0,41,Houston,Standard,66.6,5,0
+66,76433.0,23,Phoenix,Basic,50.6,4,0
+25,40859.0,16,Houston,Basic,53.3,3,0
+65,80416.0,31,New York,Basic,55.9,7,0
+65,35172.0,22,Houston,Standard,49.6,2,0
+49,47519.0,25,New York,Basic,47.6,6,0
+26,93678.0,21,Phoenix,Standard,54.9,2,0
+26,83485.0,19,Los Angeles,Standard,49.8,3,0
+32,97723.0,44,Los Angeles,Basic,60.3,1,0
+48,59023.0,28,New York,Premium,71.3,3,0
+25,39651.0,28,New York,Basic,49.4,8,0
+41,59710.0,40,New York,Standard,74.6,2,0
+24,67245.0,22,Phoenix,Basic,40.6,7,0
+46,66738.0,7,Houston,Standard,40.4,4,0
+19,89941.0,52,Phoenix,Basic,69.7,1,0
+54,57052.0,4,New York,Premium,42.8,5,0
+20,72745.0,35,Chicago,Basic,58.0,3,0
+28,43250.0,16,New York,Standard,52.5,11,1
+27,74907.0,13,Chicago,Basic,44.7,6,1
+61,65068.0,3,Los Angeles,Basic,34.8,3,0
+20,48504.0,55,Los Angeles,Basic,63.3,3,0
+40,59812.0,26,Chicago,Standard,46.2,1,1
+48,60948.0,21,New York,Standard,47.6,4,0
+44,59057.0,45,Los Angeles,Premium,73.8,3,0
+53,103970.0,3,Chicago,Standard,38.3,3,0
+59,62834.0,34,New York,Premium,55.8,4,0
+38,59634.0,30,Phoenix,Basic,54.6,6,0
+61,18856.0,34,Los Angeles,Standard,68.0,1,0
+34,45327.0,8,Houston,Standard,51.9,4,0
+69,59212.0,58,Chicago,Standard,67.3,0,0
+44,49911.0,15,Houston,Premium,50.4,6,0
+56,95398.0,41,Houston,Standard,59.8,3,0
+63,61371.0,45,Houston,Premium,80.1,1,0
+59,93346.0,21,Chicago,Standard,44.3,3,0
+62,66358.0,8,New York,Basic,53.8,2,0
+45,65819.0,18,New York,Standard,49.9,3,0
+20,63046.0,49,Chicago,Standard,69.5,3,0
+43,,55,New York,Premium,93.8,3,0
+27,102813.0,57,New York,Premium,87.1,1,0
+64,18000.0,14,New York,Basic,45.3,8,0
+30,20966.0,37,Chicago,Basic,57.8,3,0
+29,53050.0,10,New York,Basic,33.6,6,0
+30,,43,Chicago,Standard,65.0,0,0
+51,80182.0,25,Houston,Basic,68.2,2,0
+47,75408.0,43,Houston,Standard,68.5,5,0
+67,56547.0,42,Los Angeles,Standard,67.2,3,0
+39,87419.0,60,Chicago,Premium,81.7,3,0
+32,87664.0,30,Chicago,Basic,64.7,1,0
+20,69049.0,21,Los Angeles,Standard,42.7,4,0
+18,86178.0,32,Chicago,Basic,50.3,2,0
+37,70998.0,10,New York,Premium,,6,0
+66,52647.0,7,Phoenix,Basic,50.0,8,0
+45,80352.0,32,New York,Basic,71.1,2,0
+64,67433.0,50,Houston,Basic,,1,0
+23,65029.0,32,Chicago,Premium,64.9,3,0
+22,97405.0,47,New York,Basic,58.3,4,0
+61,18000.0,11,Houston,Standard,45.4,3,0
+23,33811.0,27,New York,Standard,55.8,4,0
+20,38884.0,37,Houston,Standard,67.0,3,0
+39,57008.0,21,Chicago,Basic,56.3,4,0
+66,59399.0,1,New York,Basic,35.5,5,0
+53,31839.0,5,New York,Basic,43.5,4,1
+23,43327.0,56,Houston,Basic,73.1,0,0
+61,46061.0,37,Los Angeles,Standard,65.5,3,0
+61,119063.0,16,Phoenix,Basic,45.2,3,0
+59,104638.0,16,Houston,Basic,48.6,6,0
+64,55942.0,3,Chicago,Basic,37.1,9,0
+30,57001.0,57,New York,Standard,78.4,0,0
+68,39718.0,7,Houston,Basic,44.6,6,1
+34,23021.0,46,Phoenix,Standard,60.4,1,1
+59,62429.0,15,New York,Basic,42.0,2,0
+48,43047.0,21,Los Angeles,Premium,60.8,2,0
+58,63133.0,17,New York,Standard,38.7,5,0
+50,29795.0,50,Los Angeles,Basic,68.5,3,0
+51,48237.0,2,Houston,Basic,36.7,3,0
+50,68270.0,22,Los Angeles,Basic,57.7,6,0
+58,73057.0,17,Chicago,Basic,,6,0
+56,74184.0,17,Los Angeles,Basic,55.9,2,0
+24,35949.0,12,New York,Premium,55.8,5,0
+60,83803.0,55,New York,Standard,70.3,4,0
+45,47395.0,23,Houston,Basic,56.1,0,0
+34,78923.0,26,Chicago,Standard,60.1,2,0
+44,64766.0,24,Los Angeles,Basic,59.2,5,0
+68,34719.0,59,Houston,Premium,88.5,0,0
+62,58044.0,21,New York,Basic,40.1,5,0
+61,73038.0,21,New York,Standard,38.1,7,0
+42,78485.0,20,New York,Standard,49.0,3,0
+58,61898.0,20,Phoenix,Basic,37.7,2,0
+38,98699.0,6,Houston,Basic,51.6,4,0
+53,87165.0,37,Chicago,Basic,65.8,3,0
+51,59354.0,2,New York,Premium,41.1,8,0
+30,81503.0,14,New York,Standard,40.3,3,0
+31,107543.0,13,Chicago,Standard,54.0,1,0
+21,108131.0,18,Los Angeles,Standard,39.7,7,0
+25,37984.0,46,Phoenix,Premium,73.8,1,0
+40,44616.0,36,Houston,Standard,57.0,3,0
+42,97668.0,60,Los Angeles,Standard,77.5,4,0
+26,41718.0,22,Houston,Standard,56.0,3,0
+39,35904.0,56,Phoenix,Basic,81.3,4,0
+49,54304.0,3,Los Angeles,Premium,56.7,2,0
+30,74245.0,31,Chicago,Basic,59.1,2,0
+35,62747.0,48,Phoenix,Basic,77.3,1,0
+37,50688.0,32,New York,Premium,64.9,3,0
+44,50167.0,56,Phoenix,Basic,66.4,0,0
+37,49329.0,19,New York,Basic,47.0,2,0
+56,,2,Chicago,Basic,32.5,5,0
+35,115196.0,47,Houston,Standard,63.5,5,0
+40,71545.0,5,Chicago,Premium,46.0,2,0
+37,84509.0,46,Los Angeles,Basic,67.9,0,0
+27,54240.0,45,Chicago,Basic,71.3,3,0
+53,60909.0,51,New York,Standard,81.9,3,0
+30,49302.0,29,New York,Premium,55.8,4,0
+33,18000.0,54,New York,Basic,67.5,1,0
+59,34684.0,11,Chicago,Premium,47.0,7,0
+67,25166.0,27,Los Angeles,Premium,71.8,1,0
+52,18000.0,8,New York,Basic,41.7,3,0
+65,38702.0,47,Phoenix,Premium,76.2,1,0
+62,94149.0,43,Los Angeles,Standard,70.6,3,0
+43,64022.0,49,Los Angeles,Standard,77.6,1,0
+58,93392.0,46,Los Angeles,Basic,68.2,3,0
+35,74042.0,19,New York,Premium,51.4,8,0
+41,82216.0,5,Houston,Standard,38.6,8,0
+45,45180.0,56,Los Angeles,Standard,72.7,4,1
+67,76527.0,30,New York,Premium,63.8,6,0
+62,81032.0,6,Phoenix,Standard,38.5,3,0
+43,52314.0,56,Houston,Premium,92.9,0,0
+51,77310.0,60,Houston,Premium,89.9,2,0
+28,77456.0,27,Houston,Basic,60.2,5,0
+59,52910.0,47,Phoenix,Basic,79.4,0,0
+46,40299.0,3,Los Angeles,Basic,41.6,4,0
+45,38949.0,6,Chicago,Premium,47.0,5,0
+57,66903.0,17,Chicago,Basic,53.6,5,0
+50,72194.0,40,New York,Standard,69.5,0,0
+21,47564.0,9,New York,Basic,57.6,5,0
+32,65585.0,3,New York,Basic,38.3,7,0
+27,77552.0,41,Chicago,Standard,69.1,3,0
+56,78600.0,47,Houston,Basic,70.7,3,0
+19,99141.0,45,Houston,Premium,74.6,6,0
+28,93094.0,48,Los Angeles,Basic,69.6,1,0
+49,42972.0,49,New York,Premium,82.0,3,0
+54,102039.0,37,Los Angeles,Basic,67.0,1,0
+44,53319.0,32,Chicago,Premium,76.7,2,0
+62,87987.0,52,Phoenix,Standard,75.7,1,0
+65,66496.0,21,Houston,Basic,48.8,3,0
+24,55933.0,6,Phoenix,Basic,38.0,5,1
+67,25231.0,46,Houston,Basic,61.9,1,1
+49,61226.0,17,Phoenix,Standard,57.3,5,0
+51,30694.0,59,Los Angeles,Premium,85.3,1,0
+22,86281.0,25,New York,Basic,58.5,5,0
+50,,52,New York,Basic,76.3,0,0
+55,47468.0,3,Los Angeles,Standard,40.6,4,0
+48,71643.0,40,New York,Standard,64.4,2,0
+22,49041.0,27,New York,Standard,50.9,3,0
+45,51173.0,28,Phoenix,Standard,50.5,3,0
+66,82039.0,16,New York,Standard,54.6,8,0
+55,64152.0,59,Phoenix,Premium,89.2,1,0
+25,103272.0,24,Houston,Basic,,6,0
+67,54391.0,52,Chicago,Basic,83.0,0,0
+67,86985.0,26,Chicago,Basic,51.7,4,0
+26,67143.0,3,Los Angeles,Standard,42.9,2,0
+59,82507.0,53,Chicago,Basic,72.4,4,0
+39,55163.0,12,New York,Premium,50.3,1,1
+48,63910.0,17,Phoenix,Standard,46.2,5,0
+41,62459.0,52,Los Angeles,Standard,76.6,2,0
+58,46607.0,54,New York,Standard,72.2,1,0
+69,79566.0,56,Houston,Basic,72.2,4,0
+59,79305.0,26,Chicago,Premium,63.9,3,0
+66,78058.0,46,Los Angeles,Basic,80.9,3,0
+67,98813.0,20,Chicago,Standard,39.9,3,0
+22,96886.0,45,New York,Premium,80.6,3,0
+31,,31,Chicago,Standard,55.9,4,0
+55,73207.0,4,New York,Premium,44.8,5,0
+48,51281.0,26,New York,Basic,50.9,6,0
+20,65514.0,29,New York,Premium,70.1,4,0
+22,51806.0,16,Los Angeles,Standard,51.8,4,0
+45,100642.0,23,Los Angeles,Standard,52.4,5,0
+50,,31,Los Angeles,Basic,64.8,3,0
+26,60203.0,3,New York,Basic,46.4,4,0
+26,91260.0,10,New York,Standard,46.8,6,0
+24,,47,Chicago,Basic,66.5,2,0
+47,20690.0,22,New York,Standard,55.2,3,0
+18,82508.0,37,Chicago,Premium,76.1,2,0
+47,66330.0,34,Phoenix,Premium,67.0,1,0
+42,70510.0,34,Los Angeles,Basic,50.9,3,0
+42,35819.0,25,Phoenix,Premium,53.7,1,0
+53,64489.0,29,New York,Basic,58.2,2,0
+45,109077.0,50,New York,Standard,71.9,4,0
+55,83132.0,58,Houston,Premium,81.6,0,0
+57,68734.0,16,Houston,Basic,55.3,2,0
+65,55341.0,41,Houston,Basic,66.6,2,0
+59,56319.0,59,New York,Basic,85.8,2,0
+44,18158.0,1,Houston,Standard,39.7,4,0
+43,70668.0,48,Los Angeles,Premium,74.8,1,0
+30,83601.0,30,Los Angeles,Basic,57.1,7,0
+49,30336.0,59,New York,Basic,81.0,3,0
+25,50449.0,35,Phoenix,Standard,57.6,3,0
+66,39536.0,51,New York,Basic,62.9,3,0
+61,43762.0,10,Houston,Standard,41.7,7,0
+24,66177.0,9,Chicago,Premium,48.4,2,0
+58,19143.0,56,Houston,Standard,83.3,1,0
+24,78514.0,32,Houston,Premium,68.1,1,0
+55,81585.0,34,Houston,Standard,71.4,2,0
+22,59476.0,11,New York,Premium,42.2,3,0
+43,18000.0,14,New York,Basic,46.1,5,0
+52,43079.0,50,Chicago,Basic,80.3,2,0
+55,92124.0,19,Los Angeles,Standard,43.3,5,0
+39,18000.0,36,New York,Basic,60.6,3,0
+65,57354.0,19,New York,Premium,57.0,4,0
+58,39040.0,16,Los Angeles,Standard,,4,0
+28,82701.0,10,New York,Premium,56.5,2,0
+52,50147.0,56,New York,Basic,68.8,1,0
+55,73887.0,57,Phoenix,Standard,72.5,6,1
+35,77440.0,7,Los Angeles,Standard,39.0,11,0
+56,105397.0,22,Phoenix,Basic,51.8,2,0
+64,60535.0,34,Phoenix,Standard,55.1,2,0
+60,73273.0,23,New York,Standard,58.3,4,0
+57,32329.0,44,Houston,Premium,78.1,7,0
+50,91189.0,16,Chicago,Standard,42.8,2,0
+32,48269.0,4,Chicago,Basic,30.9,5,1
+59,52663.0,21,New York,Standard,45.1,4,0
+36,64511.0,36,New York,Standard,63.3,5,0
+45,30617.0,11,New York,Basic,47.4,2,0
+34,70033.0,49,Chicago,Basic,75.0,3,0
+34,86284.0,1,Phoenix,Basic,33.9,6,0
+26,71445.0,5,Chicago,Basic,29.0,11,1
+67,30044.0,31,Houston,Standard,62.2,5,0
+25,62276.0,31,Phoenix,Basic,55.7,2,0
+22,81325.0,18,Chicago,Standard,49.9,4,0
+66,23684.0,16,New York,Basic,38.2,4,0
+46,41355.0,5,Houston,Standard,35.9,5,0
+40,84284.0,40,Los Angeles,Basic,71.1,2,0
+56,70942.0,23,New York,Premium,58.6,3,0
+37,74063.0,8,Los Angeles,Basic,48.6,2,0
+24,105909.0,24,Phoenix,Standard,39.6,3,0
+55,75308.0,57,New York,Basic,73.0,2,0
+27,79474.0,16,Los Angeles,Basic,46.4,4,0
+46,124636.0,54,New York,Standard,86.5,0,0
+67,60296.0,16,New York,Premium,49.7,5,0
+66,47447.0,12,New York,Premium,57.2,6,0
+36,74412.0,16,Houston,Basic,52.2,6,0
+58,74658.0,20,Houston,Basic,42.6,8,0
+49,53412.0,8,New York,Standard,40.7,3,0
+42,42287.0,36,Los Angeles,Standard,63.2,2,0
+25,115817.0,21,New York,Basic,41.9,4,0
+37,72191.0,44,New York,Standard,65.0,2,0
+51,48890.0,30,Chicago,Standard,62.1,7,0
+69,,27,Chicago,Standard,58.7,3,0
+18,62599.0,29,Chicago,Basic,56.8,2,0
+55,,10,Los Angeles,Basic,40.9,8,0
+62,77370.0,43,Chicago,Basic,72.2,0,0
+67,36579.0,7,New York,Standard,43.7,7,1
+40,72758.0,44,New York,Basic,66.0,0,0
+24,107085.0,60,Phoenix,Standard,87.6,2,0
+32,75256.0,46,Houston,Standard,74.6,5,0
+62,56723.0,28,Phoenix,Standard,58.7,5,0
+63,53844.0,19,Phoenix,Basic,46.8,1,0
+51,55973.0,53,Chicago,Basic,67.6,2,0
+24,59413.0,16,Phoenix,Standard,45.5,4,0
+24,56688.0,29,Los Angeles,Standard,54.9,6,0
+42,85159.0,47,New York,Premium,67.5,4,0
+48,26869.0,56,New York,Basic,77.9,3,0
+19,83964.0,56,New York,Premium,95.1,0,0
+53,56647.0,6,New York,Basic,43.5,5,1
+46,73293.0,54,Los Angeles,Basic,69.5,3,0
+18,40206.0,7,Houston,Basic,36.7,4,0
+22,94230.0,36,Houston,Standard,62.6,4,0
+41,92404.0,56,Chicago,Basic,76.4,0,0
+55,86111.0,40,New York,Basic,68.5,1,0
+60,31675.0,57,Houston,Standard,81.6,0,0
+40,83241.0,21,Los Angeles,Standard,56.6,5,0
+33,73907.0,19,New York,Basic,41.9,5,0
+68,29684.0,20,Los Angeles,Basic,48.3,8,1
+41,64465.0,22,Los Angeles,Standard,49.3,4,0
+34,73020.0,41,New York,Basic,63.5,4,0
+41,77234.0,28,Houston,Basic,61.5,3,0
+18,68900.0,45,Houston,Standard,75.0,1,0
+33,71407.0,25,Chicago,Basic,61.1,5,0
+44,97419.0,19,New York,Standard,55.2,0,0
+65,91973.0,12,Houston,Basic,44.1,4,0
+56,18000.0,34,Chicago,Basic,58.7,3,0
+58,58016.0,54,New York,Basic,64.0,2,0
+46,61378.0,52,Chicago,Basic,79.5,4,0
+23,26454.0,16,Los Angeles,Basic,47.9,1,0
+38,67072.0,29,Los Angeles,Basic,60.0,3,1
+69,92473.0,43,New York,Premium,80.3,3,0
+20,41096.0,37,Los Angeles,Premium,66.4,1,1
+63,72401.0,5,New York,Basic,32.2,7,0
+53,44852.0,36,New York,Standard,,1,0
+32,50218.0,3,New York,Standard,39.7,5,0
+58,,7,Phoenix,Premium,46.4,6,0
+61,53064.0,40,Los Angeles,Basic,64.3,2,0
+20,75169.0,7,Los Angeles,Basic,48.0,4,0
+23,23833.0,21,Los Angeles,Basic,55.6,5,1
+52,105971.0,36,Phoenix,Basic,52.8,3,0
+69,78258.0,40,Chicago,Basic,74.9,2,0
+19,60985.0,27,Phoenix,Premium,72.2,2,0
+52,77662.0,6,Los Angeles,Premium,49.1,5,0
+25,33984.0,48,New York,Basic,62.4,3,0
+51,91016.0,57,Chicago,Standard,82.7,2,0
+50,57872.0,54,Los Angeles,Basic,78.1,1,0
+22,60510.0,45,Houston,Standard,58.9,3,0
+53,54184.0,25,Houston,Standard,51.3,5,0
+64,52226.0,53,Los Angeles,Basic,90.1,5,0
+62,80283.0,30,Phoenix,Premium,66.1,5,0
+19,,9,Chicago,Premium,45.9,7,0
+30,79338.0,52,New York,Standard,65.4,4,0
+30,64807.0,20,Los Angeles,Standard,58.4,7,0
+41,76290.0,57,New York,Standard,81.5,2,0
+25,55785.0,23,Houston,Basic,63.0,1,0
+62,114054.0,53,New York,Basic,,3,0
+58,30506.0,33,Los Angeles,Standard,66.3,4,0
+60,92741.0,29,Chicago,Basic,51.8,3,0
+28,95094.0,18,New York,Premium,59.0,5,0
+18,46253.0,51,New York,Basic,74.9,1,0
+65,114044.0,4,Chicago,Basic,47.0,5,0
+33,86901.0,29,New York,Basic,55.6,7,0
+52,86365.0,23,Los Angeles,Premium,,5,0
+65,65616.0,33,Los Angeles,Basic,60.0,3,0
+19,60221.0,16,New York,Basic,39.0,2,0
+18,60393.0,40,New York,Basic,50.3,3,0
+18,73592.0,24,Houston,Standard,57.0,5,0
+26,95826.0,12,Phoenix,Premium,50.2,7,0
+20,68989.0,12,New York,Basic,46.4,0,0
+60,44948.0,42,Phoenix,Premium,83.0,0,0
+49,83137.0,16,Chicago,Basic,55.8,4,0
+68,85265.0,19,Chicago,Standard,51.9,5,0
+59,79403.0,38,Houston,Basic,72.9,5,0
+68,81401.0,20,Houston,Standard,53.9,3,0
+30,59040.0,24,Houston,Standard,53.0,6,0
+32,44562.0,15,Los Angeles,Standard,49.8,2,0
+62,45900.0,21,Chicago,Basic,43.1,4,0
+30,29020.0,42,Los Angeles,Premium,82.1,2,0
+20,,33,New York,Premium,56.5,1,1
+52,63164.0,60,Chicago,Standard,74.9,2,0
+59,,47,New York,Standard,68.3,4,0
+68,18000.0,2,New York,Standard,30.2,8,0
+66,37559.0,23,New York,Basic,49.4,4,0
+24,89658.0,18,New York,Premium,66.6,8,0
+58,50378.0,36,Chicago,Basic,68.2,3,0
+61,72933.0,16,Chicago,Standard,43.4,4,0
+54,34405.0,58,Los Angeles,Basic,75.0,1,0
+60,96652.0,18,New York,Basic,41.1,4,0
+61,61831.0,32,Los Angeles,Standard,64.0,2,0
+41,71381.0,8,Los Angeles,Standard,39.0,6,0
+20,116167.0,55,Houston,Premium,73.3,2,0
+41,98362.0,55,Chicago,Premium,84.9,3,0
+28,58256.0,48,Los Angeles,Basic,73.0,2,0
+23,51949.0,22,Los Angeles,Basic,58.8,2,0
+24,57838.0,4,Phoenix,Basic,40.6,2,0
+54,76218.0,43,Houston,Standard,64.0,3,0
+44,62685.0,26,Los Angeles,Standard,65.3,5,0
+46,56305.0,60,Los Angeles,Premium,90.0,0,0
+56,97278.0,42,New York,Standard,69.1,4,0
+46,62487.0,33,Phoenix,Basic,58.0,1,0
+50,115591.0,60,Los Angeles,Standard,83.3,1,0
+22,66996.0,49,New York,Standard,63.1,1,0
+62,104277.0,28,Phoenix,Standard,54.3,2,0
+41,72861.0,2,Houston,Basic,31.7,3,0
+26,86185.0,6,New York,Basic,36.4,5,0
+60,,27,New York,Basic,62.3,4,0
+56,46217.0,34,New York,Basic,58.2,1,0
+20,75114.0,2,Chicago,Standard,40.0,7,0
+28,86748.0,8,New York,Basic,50.4,5,0
+18,65886.0,43,Phoenix,Standard,66.9,2,0
+32,36699.0,46,Phoenix,Standard,75.8,1,0
+23,35074.0,2,Chicago,Premium,48.1,8,0
+54,33603.0,31,Chicago,Basic,59.8,2,0
+45,26112.0,5,Los Angeles,Basic,45.4,3,1
+68,67409.0,44,New York,Basic,80.4,0,0
+56,89751.0,51,Houston,Basic,70.2,0,0
+49,64705.0,53,New York,Basic,68.0,2,0
+44,18000.0,36,New York,Standard,56.3,2,0
+20,,38,Los Angeles,Basic,69.7,2,0
+21,61418.0,56,New York,Basic,83.3,1,0
+50,111112.0,37,Los Angeles,Basic,60.6,1,0
+18,32943.0,27,Houston,Standard,44.4,1,1
+20,56405.0,46,Houston,Premium,75.0,2,0
+29,102529.0,36,Chicago,Standard,65.7,2,0
+63,74900.0,51,Houston,Standard,73.6,0,0
+41,77393.0,32,Los Angeles,Standard,61.6,1,0
+54,67521.0,53,Houston,Standard,71.4,1,0
+39,72259.0,3,Los Angeles,Basic,41.7,8,0
+27,82107.0,3,New York,Standard,40.1,5,1
+37,,6,Phoenix,Standard,43.5,5,0
+22,84317.0,34,New York,Basic,61.2,3,0
+58,34794.0,43,New York,Standard,67.8,5,0
+27,72224.0,13,New York,Standard,48.2,4,0
+37,68932.0,10,Los Angeles,Standard,38.7,3,0
+68,51442.0,52,Los Angeles,Basic,76.1,1,0
+48,64501.0,46,Chicago,Standard,73.8,2,0
+41,51304.0,39,Phoenix,Premium,79.7,4,0
+46,41423.0,30,Los Angeles,Basic,59.3,4,0
+58,57220.0,26,Chicago,Basic,48.3,4,0
+31,40712.0,2,Los Angeles,Basic,32.5,5,0
+51,72102.0,12,Houston,Basic,38.2,9,0
+63,39698.0,54,New York,Premium,85.5,2,0
+47,80663.0,21,New York,Standard,50.9,3,0
+41,39007.0,43,Los Angeles,Basic,59.5,3,0
+25,52542.0,43,Chicago,Basic,55.5,8,0
+30,,19,Houston,Premium,40.5,12,0
+67,94153.0,13,Chicago,Basic,27.5,3,0
+46,72266.0,42,Houston,Standard,65.6,2,0
+33,60342.0,6,Los Angeles,Basic,53.9,5,0
+39,75972.0,30,New York,Basic,67.6,4,0
+48,18642.0,54,New York,Standard,67.7,3,0
+45,64051.0,43,New York,Basic,68.8,1,0
+54,108945.0,46,Los Angeles,Standard,60.3,2,0
+31,67912.0,5,Los Angeles,Basic,31.5,5,0
+51,66494.0,12,Los Angeles,Standard,37.6,4,0
+41,77059.0,17,Chicago,Standard,46.0,5,0
+66,84703.0,18,Los Angeles,Standard,49.3,2,0
+26,21056.0,12,Chicago,Basic,43.9,7,1
+25,27989.0,59,Chicago,Standard,82.5,1,0
+42,69626.0,10,Los Angeles,Premium,52.2,3,0
+44,49273.0,43,Los Angeles,Basic,65.7,4,0
+53,93865.0,36,Chicago,Basic,56.6,1,0
+39,58066.0,37,Chicago,Premium,65.0,2,0
+65,22440.0,13,Los Angeles,Basic,35.7,5,0
+42,37104.0,19,Los Angeles,Standard,53.4,4,0
+24,18000.0,37,Chicago,Standard,60.2,3,0
+24,59849.0,18,Chicago,Basic,36.8,5,0
+68,60856.0,42,New York,Standard,66.8,1,0
+24,55662.0,3,Los Angeles,Standard,28.9,7,0
+67,88735.0,5,Phoenix,Basic,49.3,5,0
+32,91367.0,44,New York,Premium,75.9,0,0
+22,61251.0,38,Houston,Basic,67.8,2,0
+33,18037.0,3,New York,Basic,46.1,3,1
+49,78580.0,54,Los Angeles,Premium,79.5,1,0
+40,77218.0,1,Los Angeles,Basic,37.1,5,0
+58,71807.0,58,New York,Premium,90.4,2,0
+49,86593.0,44,Phoenix,Basic,68.4,2,0
+38,39374.0,60,Los Angeles,Standard,81.4,1,0
+51,109193.0,57,Phoenix,Basic,68.4,2,0
+68,43893.0,19,Los Angeles,Standard,53.6,3,0
+39,81483.0,46,Houston,Standard,63.7,5,0
+25,27878.0,13,Phoenix,Premium,59.2,2,0
+39,44534.0,29,Chicago,Premium,68.5,8,0
+61,98360.0,15,New York,Standard,52.4,2,0
+29,59260.0,30,Chicago,Standard,59.7,3,0
+67,83478.0,53,Chicago,Standard,78.4,1,0
+48,70213.0,27,Phoenix,Premium,66.5,7,0
+49,62691.0,6,Los Angeles,Standard,52.2,1,0
+34,95005.0,20,New York,Premium,59.9,4,0
+65,59794.0,48,New York,Basic,70.6,3,0
+19,25824.0,32,Chicago,Standard,62.1,6,0
+33,,34,Phoenix,Standard,54.1,7,0
+39,77126.0,26,New York,Basic,48.5,1,1
+42,73701.0,18,Houston,Basic,49.4,7,0
+42,30525.0,36,Phoenix,Premium,72.8,0,0
+25,49064.0,38,New York,Basic,57.3,1,0
+29,52202.0,54,New York,Basic,77.4,2,0
+22,56960.0,38,Chicago,Basic,73.1,1,0
+47,34730.0,60,Chicago,Basic,68.6,2,0
+36,51176.0,50,New York,Standard,79.5,0,0
+47,48971.0,5,Houston,Premium,32.5,7,0
+48,81974.0,24,Chicago,Premium,58.0,7,0
+54,82801.0,24,Phoenix,Standard,63.8,4,0
+46,,1,Houston,Standard,33.9,6,0
+51,56375.0,11,Houston,Basic,45.5,3,0
+48,68078.0,46,Los Angeles,Premium,84.4,1,0
+51,47035.0,22,New York,Basic,42.8,2,0
+50,39770.0,9,Los Angeles,Basic,42.4,5,0
+34,44315.0,18,New York,Premium,59.2,4,0
+30,51034.0,17,Chicago,Premium,66.9,7,0
+58,39404.0,11,New York,Basic,34.3,7,0
+35,68565.0,7,Los Angeles,Standard,36.0,8,0
+46,81054.0,46,New York,Standard,61.9,4,0
+28,30084.0,50,Los Angeles,Basic,66.3,1,0
+40,65553.0,30,New York,Basic,64.4,3,0
+45,60161.0,37,Chicago,Basic,61.6,4,0
+50,72513.0,56,Houston,Standard,72.4,2,0
+45,64715.0,51,New York,Basic,70.1,1,0
+36,33021.0,2,Houston,Standard,34.8,4,0
+68,37227.0,58,Houston,Basic,75.0,1,0
+44,65647.0,5,Los Angeles,Premium,40.9,6,0
+60,87633.0,2,Chicago,Standard,34.2,7,0
+56,18000.0,25,Los Angeles,Premium,63.7,1,0
+47,72606.0,45,New York,Basic,64.7,1,0
+64,91172.0,5,Chicago,Standard,42.7,2,0
+24,61633.0,18,New York,Premium,59.4,5,0
+65,77104.0,16,Houston,Basic,44.1,4,0
+62,49532.0,24,Phoenix,Basic,49.5,7,0
+44,62374.0,60,Houston,Basic,93.0,0,0
+56,29340.0,20,Chicago,Basic,63.7,3,0
+45,18000.0,13,Chicago,Basic,39.1,4,1
+31,85741.0,8,Phoenix,Basic,37.4,3,0
+59,43330.0,12,New York,Basic,37.6,5,0
+30,54978.0,8,New York,Standard,50.9,1,0
+34,34498.0,35,Chicago,Basic,56.1,6,0
+45,33981.0,26,Los Angeles,Basic,57.2,2,1
+61,61176.0,30,Los Angeles,Standard,68.0,5,0
+37,48949.0,50,New York,Basic,,3,0
+43,73315.0,35,Chicago,Basic,63.6,5,0
+20,74956.0,10,New York,Basic,48.2,2,0
+24,72059.0,23,New York,Basic,47.8,5,0
+20,70249.0,19,New York,Standard,55.0,5,0
+21,99711.0,50,Los Angeles,Basic,65.8,3,0
+63,41513.0,19,Houston,Basic,57.5,4,0
+61,63791.0,9,Los Angeles,Premium,46.1,8,0
+60,89919.0,45,Chicago,Premium,76.3,1,0
+20,,26,Houston,Basic,49.2,2,0
+22,33721.0,6,Los Angeles,Basic,33.7,6,0
+32,58128.0,42,Houston,Standard,63.0,3,0
+47,94879.0,13,Chicago,Premium,40.9,4,0
+35,76178.0,53,Chicago,Premium,83.1,1,1
+43,69296.0,50,New York,Basic,68.7,2,0
+26,60211.0,23,New York,Basic,56.9,4,0
+56,56556.0,34,Phoenix,Basic,61.2,5,0
+34,71341.0,35,Houston,Premium,66.7,3,0
+21,59448.0,40,Phoenix,Premium,70.7,4,0
+56,64063.0,5,Phoenix,Basic,37.9,5,0
+64,66729.0,20,New York,Standard,60.6,2,0
+18,50082.0,11,Houston,Basic,40.0,3,0
+40,76707.0,42,Los Angeles,Standard,60.5,4,0
+61,129113.0,5,Houston,Premium,44.2,3,0
+54,25906.0,32,New York,Standard,49.2,4,0
+62,72128.0,44,Los Angeles,Basic,69.6,2,0
+39,48276.0,57,Houston,Standard,77.6,2,0
+37,77703.0,18,Houston,Basic,54.9,6,1
+54,66024.0,1,Chicago,Premium,,7,0
+25,81761.0,44,Los Angeles,Basic,81.3,3,0
+30,90861.0,1,Los Angeles,Premium,45.4,6,0
+49,69233.0,4,Phoenix,Basic,36.3,6,0
+52,89905.0,60,Los Angeles,Basic,70.6,2,0
+24,18000.0,52,Los Angeles,Basic,78.8,0,0
+44,99990.0,43,Chicago,Basic,67.0,3,0
+36,73251.0,51,Los Angeles,Basic,73.9,5,0
+44,88713.0,5,Chicago,Standard,30.9,7,0
+67,38163.0,6,Los Angeles,Basic,40.5,7,0
+21,46723.0,19,Houston,Basic,50.7,4,0
+69,68211.0,2,Phoenix,Basic,40.6,2,0
+41,64625.0,54,Phoenix,Basic,70.3,2,0
+58,71228.0,4,Chicago,Premium,54.2,7,0
+40,88859.0,33,Los Angeles,Premium,81.1,4,0
+34,26165.0,52,Houston,Basic,65.6,3,0
+58,86424.0,45,Houston,Standard,71.9,3,0
+53,65182.0,15,Chicago,Standard,28.7,5,0
+25,60517.0,29,Chicago,Premium,71.7,2,0
+54,32635.0,33,Houston,Basic,47.6,4,0
+57,76067.0,47,Chicago,Basic,67.4,1,0
+38,18000.0,26,Houston,Standard,46.3,4,0
+66,79265.0,18,New York,Premium,59.1,2,0
+51,32174.0,48,Los Angeles,Standard,77.0,0,0
+35,66176.0,54,Chicago,Standard,64.9,0,0
+18,62378.0,30,New York,Basic,53.8,5,0
+53,90730.0,2,Houston,Standard,30.3,10,0
+28,61070.0,31,Chicago,Premium,77.0,4,0
+57,49729.0,54,New York,Basic,78.6,0,0
+45,53855.0,60,Houston,Standard,72.9,0,0
+42,93003.0,25,Houston,Basic,49.8,5,1
+26,76799.0,10,Houston,Standard,52.0,5,0
+54,56516.0,35,Los Angeles,Standard,64.4,4,0
+26,59798.0,50,Houston,Standard,65.4,3,0
+39,30522.0,57,Los Angeles,Premium,86.4,0,0
+61,73546.0,4,Chicago,Basic,38.1,4,0
+65,26284.0,18,New York,Basic,45.6,4,0
+69,81540.0,29,Chicago,Basic,43.5,7,1
+67,67830.0,6,Houston,Basic,34.3,7,0
+46,117513.0,54,Chicago,Basic,81.9,3,0
+28,40797.0,7,Los Angeles,Basic,40.0,3,0
+61,62741.0,40,Houston,Basic,65.2,1,0
+59,104562.0,56,Chicago,Basic,76.6,2,0
+69,91211.0,42,New York,Basic,79.7,2,0
+51,49683.0,46,Phoenix,Standard,70.7,0,0
+25,69927.0,16,Houston,Basic,53.2,5,1
+44,65044.0,50,Phoenix,Standard,68.9,1,0
+41,71203.0,26,Phoenix,Premium,63.4,3,0
+61,49629.0,4,Phoenix,Standard,39.5,4,1
+38,63035.0,22,Houston,Basic,48.4,2,0
+35,29843.0,21,Chicago,Basic,48.0,6,0
+22,67973.0,32,New York,Standard,64.3,3,0
+61,74900.0,16,Chicago,Standard,42.7,4,0
+57,59997.0,28,Houston,Basic,55.5,4,1
+20,29469.0,26,Chicago,Basic,57.6,5,1
+40,86748.0,20,Houston,Standard,45.2,4,0
+42,73020.0,42,New York,Basic,73.8,1,0
+42,49028.0,19,Los Angeles,Standard,50.7,3,0
+65,58827.0,46,Los Angeles,Basic,65.7,5,0
+25,31985.0,16,Los Angeles,Basic,33.8,6,1
+33,42441.0,52,New York,Premium,,1,0
+27,53168.0,22,New York,Basic,52.9,5,0
+30,92025.0,3,Houston,Standard,47.7,6,0
+65,50931.0,9,Los Angeles,Basic,43.0,8,0
+66,79085.0,49,New York,Basic,77.0,3,0
+20,53157.0,53,New York,Premium,76.5,2,0
+50,70455.0,13,Los Angeles,Basic,39.9,10,1
+30,61889.0,37,New York,Basic,68.8,4,0
+28,84207.0,35,Houston,Premium,68.0,0,0
+33,53234.0,9,Houston,Standard,49.4,3,0
+28,30404.0,28,New York,Standard,60.7,3,0
+43,34597.0,42,Chicago,Basic,68.0,2,0
+69,53299.0,59,New York,Basic,77.4,0,0
+48,37521.0,51,Los Angeles,Standard,66.5,2,0
+55,74025.0,6,Phoenix,Basic,52.3,3,0
+43,54753.0,15,Chicago,Basic,51.4,3,0
+18,117241.0,27,Phoenix,Standard,55.2,6,0
+22,26770.0,10,New York,Basic,42.6,2,0
+31,69480.0,35,Los Angeles,Basic,62.0,2,0
+30,40185.0,1,Los Angeles,Basic,40.1,2,0
+61,54145.0,7,Los Angeles,Basic,,6,0
+61,68111.0,3,Phoenix,Standard,41.6,6,0
+62,18000.0,18,New York,Premium,56.5,1,0
+51,70210.0,46,Houston,Basic,60.3,2,0
+46,106864.0,11,Houston,Basic,40.6,9,0
+51,55024.0,60,Chicago,Standard,67.1,3,0
+39,70716.0,17,Los Angeles,Basic,46.2,4,0
+52,87548.0,3,Los Angeles,Standard,36.5,3,0
+59,61393.0,21,Los Angeles,Premium,64.6,3,0
+57,52219.0,45,Houston,Standard,80.3,2,0
+49,18000.0,7,Los Angeles,Basic,28.2,6,1
+21,79102.0,5,Phoenix,Premium,62.2,6,0
+55,62510.0,51,Chicago,Basic,71.0,2,0
+37,42721.0,36,Los Angeles,Premium,,3,0
+56,67785.0,21,Houston,Standard,44.7,1,0
+46,52159.0,46,Los Angeles,Standard,76.6,0,0
+63,53375.0,51,Phoenix,Premium,83.4,1,0
+35,78338.0,22,New York,Standard,54.3,0,0
+66,35556.0,34,Phoenix,Basic,50.2,1,0
+61,88041.0,1,Houston,Basic,37.1,5,0
+35,34251.0,19,Houston,Standard,55.3,3,0
+43,50421.0,36,Los Angeles,Standard,59.4,4,0
+45,107305.0,12,Houston,Basic,53.4,2,0
+57,,60,Los Angeles,Standard,86.8,0,0
+53,,59,Houston,Standard,72.3,4,0
+62,44308.0,16,New York,Basic,58.6,2,0
+37,53356.0,24,Los Angeles,Basic,52.3,5,0
+44,66612.0,12,Los Angeles,Basic,45.9,3,0
+40,65826.0,31,Los Angeles,Basic,58.1,4,0
+65,63001.0,8,Los Angeles,Basic,43.3,3,0
+33,64322.0,24,Houston,Basic,37.0,4,0
+48,60284.0,34,New York,Basic,59.2,3,0
+24,33276.0,37,Houston,Basic,55.7,1,0
+62,53637.0,36,New York,Standard,70.6,4,0
+37,85122.0,14,Houston,Basic,56.4,3,0
+35,34897.0,48,Houston,Premium,86.3,1,0
+48,60830.0,42,Los Angeles,Premium,74.2,3,0
+43,46965.0,46,Houston,Standard,62.2,3,1
+62,67450.0,29,Phoenix,Premium,62.2,4,0
+45,56450.0,54,Houston,Premium,96.9,1,0
+44,97503.0,24,Los Angeles,Basic,47.0,6,0
+23,76145.0,49,Los Angeles,Standard,56.1,3,0
+19,36140.0,13,Houston,Basic,48.4,8,1
+38,79767.0,15,Los Angeles,Standard,52.6,8,0
+69,47958.0,32,Houston,Standard,68.1,4,0
+65,52306.0,34,Los Angeles,Basic,67.3,2,0
+50,71904.0,45,Houston,Basic,75.6,2,0
+50,54182.0,18,New York,Premium,60.7,2,0
+38,84643.0,53,New York,Basic,61.3,2,0
+27,47961.0,20,Phoenix,Basic,50.3,4,0
+18,51383.0,33,Houston,Basic,63.3,3,0
+35,50560.0,56,Phoenix,Standard,74.9,2,0
+34,52556.0,33,Phoenix,Premium,67.7,4,0
+27,89182.0,41,Los Angeles,Standard,61.5,0,0
+31,78834.0,55,Los Angeles,Basic,69.1,2,0
+19,102619.0,59,New York,Basic,89.6,1,0
+49,114888.0,30,Los Angeles,Basic,66.4,6,0
+66,42324.0,26,New York,Standard,54.1,4,0
+53,66549.0,12,Phoenix,Premium,58.1,2,0
+41,39124.0,33,New York,Standard,54.5,2,0
+39,47893.0,56,New York,Basic,79.6,2,0
+33,51138.0,30,New York,Standard,68.2,3,0
+25,41743.0,21,New York,Basic,42.4,3,0
+49,41858.0,7,New York,Standard,46.6,1,0
+47,61826.0,24,Chicago,Standard,52.8,8,0
+18,38232.0,15,Los Angeles,Standard,50.8,3,0
+39,83527.0,59,Chicago,Standard,88.4,1,0
+32,44809.0,32,Phoenix,Premium,81.9,2,0
+26,126811.0,9,Chicago,Basic,42.2,3,0
+54,55070.0,5,Chicago,Basic,44.2,4,0
+45,66584.0,52,Los Angeles,Basic,73.6,2,0
+50,36502.0,56,New York,Standard,73.5,0,0
+55,102534.0,46,Los Angeles,Standard,70.7,2,0
+69,89629.0,8,Phoenix,Standard,45.4,5,0
+59,71532.0,6,Chicago,Standard,41.3,5,0
+50,35370.0,12,New York,Basic,35.5,9,0
